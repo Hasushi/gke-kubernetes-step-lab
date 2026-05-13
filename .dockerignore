@@ -1,0 +1,9 @@
+.git
+.env
+dist
+tmp
+bin
+README.md
+docs
+k8s
+scripts
